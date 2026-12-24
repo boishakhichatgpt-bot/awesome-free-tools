@@ -19,7 +19,8 @@ def anchor(s):
 def main(src):
     data = json.loads(Path(src).read_text(encoding="utf-8"))
     cats = {c["slug"]: c for c in data["categories"]}
-    tools = [t for t in data["tools"] if t["category"] not in SKIP]
+    tools = [t for t in data["tools"] if t["category"] not in SKIP
+             and "bangla" not in (t["name"] + " " + t.get("short", "")).lower()]
     by = {}
     for t in tools:
         by.setdefault(t["category"], []).append(t)
@@ -55,7 +56,7 @@ def main(src):
         for t in sorted(by[c], key=lambda x: x["name"].lower()):
             short = t.get("short", "").strip().rstrip(".")
             out.append(f"- [{t['name']}]({SITE}/{t['slug']}/) - {short}.")
-        out += ["", f"[All {name.lower()} on KitMint]({SITE}/{c}/)", "", "**[⬆ back to top](#contents)**", ""]
+        out += ["", f"[All {name} on KitMint]({SITE}/{c}/)", "", "**[⬆ back to top](#contents)**", ""]
     out += [
         "## Other languages",
         "",

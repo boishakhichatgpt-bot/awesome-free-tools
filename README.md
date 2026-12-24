@@ -1,8 +1,8 @@
 # Awesome Free Tools
 
-> A hand-organised list of **294 free online tools** for PDFs, images, video, text, code, money and everyday tasks. Every tool works in the browser on phone and desktop, with no sign-up and no watermark.
+> A hand-organised list of **292 free online tools** for PDFs, images, video, text, code, money and everyday tasks. Every tool works in the browser on phone and desktop, with no sign-up and no watermark.
 
-![Tools](https://img.shields.io/badge/tools-294-0f766e) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20ES%20%7C%20PT%20%7C%20ID-1e3a8a) ![License](https://img.shields.io/badge/license-CC0-6b7280)
+![Tools](https://img.shields.io/badge/tools-292-0f766e) ![Price](https://img.shields.io/badge/price-free-16a34a) ![Languages](https://img.shields.io/badge/languages-EN%20%7C%20ES%20%7C%20PT%20%7C%20ID-1e3a8a) ![License](https://img.shields.io/badge/license-CC0-6b7280)
 
 All tools in this list are part of [KitMint](https://kitmint.app/), a free tool site. Most of them run fully in your browser, so your files are never uploaded. The AI tools send your text over an encrypted connection to an AI provider only to create the result, and nothing is stored.
 
@@ -10,7 +10,7 @@ All tools in this list are part of [KitMint](https://kitmint.app/), a free tool 
 
 - [PDF Tools](#pdf-tools) (32)
 - [Image Tools](#image-tools) (45)
-- [AI Tools](#ai-tools) (35)
+- [AI Tools](#ai-tools) (33)
 - [Video & Audio Tools](#video--audio-tools) (21)
 - [Text Tools](#text-tools) (28)
 - [Developer Tools](#developer-tools) (26)
@@ -63,7 +63,7 @@ Merge, split, compress and convert PDFs right in your browser. Fast, free, no si
 - [Watermark PDF](https://kitmint.app/watermark-pdf/) - Stamp text like CONFIDENTIAL or DRAFT on PDF pages.
 - [Word to PDF](https://kitmint.app/word-to-pdf/) - Convert DOCX documents to PDF in your browser.
 
-[All pdf tools on KitMint](https://kitmint.app/pdf-tools/)
+[All PDF Tools on KitMint](https://kitmint.app/pdf-tools/)
 
 **[⬆ back to top](#contents)**
 
@@ -117,7 +117,7 @@ Compress, resize, crop and convert images right in your browser. Your photos are
 - [WebP to PNG](https://kitmint.app/webp-to-png/) - Convert WebP images to PNG in bulk, right in your browser.
 - [YouTube Thumbnail Maker](https://kitmint.app/youtube-thumbnail-maker/) - Make YouTube thumbnails and social images with a big title.
 
-[All image tools on KitMint](https://kitmint.app/image-tools/)
+[All Image Tools on KitMint](https://kitmint.app/image-tools/)
 
 **[⬆ back to top](#contents)**
 
@@ -125,7 +125,6 @@ Compress, resize, crop and convert images right in your browser. Your photos are
 
 AI writer, paraphraser, grammar checker, translator, cover letter, caption and bio generators, math solver and more. Free uses every day, no sign-up.
 
-- [AI Application Writer (Bangla Dorkhasto)](https://kitmint.app/ai-application-writer/) - Write Bangla or English applications: leave, school, job, bank.
 - [AI Bio Generator](https://kitmint.app/ai-bio-generator/) - Bios for Instagram, TikTok, LinkedIn and your website.
 - [AI Business Name & Slogan Generator](https://kitmint.app/ai-business-name-generator/) - Brand name ideas and catchy slogans for your business.
 - [AI Caption Generator](https://kitmint.app/ai-caption-generator/) - Instagram, Facebook and TikTok captions with hashtags.
@@ -154,14 +153,13 @@ AI writer, paraphraser, grammar checker, translator, cover letter, caption and b
 - [AI Subtitle Translator](https://kitmint.app/ai-subtitle-translator/) - Translate SRT, VTT and SBV subtitles into 40 languages, timings kept.
 - [AI Text Generator](https://kitmint.app/ai-text-generator/) - Write paragraphs, articles, blog posts and essays from a topic.
 - [AI Text Summarizer](https://kitmint.app/ai-text-summarizer/) - Summarize articles and long text into a paragraph or bullet points.
-- [AI Translator](https://kitmint.app/ai-translator/) - Natural translations in 40 languages, including Bangla.
 - [AI Wishes & Message Generator](https://kitmint.app/ai-wishes-generator/) - Birthday, anniversary, Eid and thank-you messages written for you.
 - [AI YouTube Script Generator](https://kitmint.app/ai-youtube-script-generator/) - Full video scripts with hook, sections and B-roll notes.
 - [AI YouTube Title & Description Generator](https://kitmint.app/ai-youtube-title-generator/) - SEO titles, description, tags and hashtags for your video.
 - [Chat with PDF](https://kitmint.app/chat-with-pdf/) - Ask questions about any PDF and get answers with page numbers.
 - [Image to Prompt](https://kitmint.app/image-to-prompt/) - Turn any picture into a detailed AI image prompt for Midjourney, DALL-E or Stable Diffusion.
 
-[All ai tools on KitMint](https://kitmint.app/ai-tools/)
+[All AI Tools on KitMint](https://kitmint.app/ai-tools/)
 
 **[⬆ back to top](#contents)**
 
@@ -191,7 +189,7 @@ Compress videos, convert video to MP3 and record your screen. Runs in your brows
 - [Voice Recorder](https://kitmint.app/voice-recorder/) - Record your voice and save it as MP3.
 - [Volume Booster](https://kitmint.app/volume-booster/) - Make audio or video louder without distortion.
 
-[All video & audio tools on KitMint](https://kitmint.app/video-tools/)
+[All Video & Audio Tools on KitMint](https://kitmint.app/video-tools/)
 
 **[⬆ back to top](#contents)**
 
@@ -228,7 +226,7 @@ Count, clean, convert and compare text. Instant results, nothing leaves your bro
 - [Word Cloud Generator](https://kitmint.app/word-cloud-generator/) - Make a word cloud image from any text.
 - [Word Counter](https://kitmint.app/word-counter/) - Count words, characters, sentences and reading time as you type.
 
-[All text tools on KitMint](https://kitmint.app/text-tools/)
+[All Text Tools on KitMint](https://kitmint.app/text-tools/)
 
 **[⬆ back to top](#contents)**
 
@@ -263,7 +261,7 @@ JSON, Base64, hashes, regex, UUIDs and more. Fast, private tools that run in you
 - [XML Formatter](https://kitmint.app/xml-formatter/) - Beautify, validate and minify XML.
 - [YAML to JSON Converter](https://kitmint.app/yaml-to-json/) - Convert YAML files to JSON.
 
-[All developer tools on KitMint](https://kitmint.app/developer-tools/)
+[All Developer Tools on KitMint](https://kitmint.app/developer-tools/)
 
 **[⬆ back to top](#contents)**
 
@@ -304,7 +302,7 @@ Age, percentage, EMI, BMI, GPA, date and unit calculators. Instant answers as yo
 - [Tip Calculator](https://kitmint.app/tip-calculator/) - Calculate the tip and split the bill.
 - [Unit Converter](https://kitmint.app/unit-converter/) - Length, weight, area (bigha/katha/decimal), volume, temperature, speed, data.
 
-[All calculators on KitMint](https://kitmint.app/calculators/)
+[All Calculators on KitMint](https://kitmint.app/calculators/)
 
 **[⬆ back to top](#contents)**
 
@@ -319,7 +317,7 @@ Free invoice, receipt and quotation makers. Create professional PDFs in your bro
 - [Resume Builder](https://kitmint.app/resume-builder/) - Make a professional CV with 15 templates and download a PDF.
 - [VAT Calculator](https://kitmint.app/vat-calculator/) - Add or remove VAT at any rate.
 
-[All business tools on KitMint](https://kitmint.app/business-tools/)
+[All Business Tools on KitMint](https://kitmint.app/business-tools/)
 
 **[⬆ back to top](#contents)**
 
@@ -347,7 +345,7 @@ Stopwatch, timer, spin the wheel, typing test and screen recorder. Free, no sign
 - [Webcam Test](https://kitmint.app/webcam-test/) - Check your camera works, see its resolution and frame rate.
 - [What Is My IP](https://kitmint.app/what-is-my-ip/) - See your public IP address, location, internet provider and browser details.
 
-[All online utilities on KitMint](https://kitmint.app/utilities/)
+[All Online Utilities on KitMint](https://kitmint.app/utilities/)
 
 **[⬆ back to top](#contents)**
 
@@ -360,7 +358,7 @@ Create QR codes for links, WiFi, WhatsApp and contacts, and print-ready barcodes
 - [QR Code Scanner](https://kitmint.app/qr-code-scanner/) - Scan QR codes with your camera or from an image or screenshot.
 - [WiFi QR Code Generator](https://kitmint.app/wifi-qr-code-generator/) - Let guests join your WiFi by scanning a QR code.
 
-[All qr code & barcode on KitMint](https://kitmint.app/qr-barcode/)
+[All QR Code & Barcode on KitMint](https://kitmint.app/qr-barcode/)
 
 **[⬆ back to top](#contents)**
 
@@ -377,7 +375,7 @@ Meta tags, social previews, robots.txt, sitemaps, UTM and WhatsApp links for bet
 - [WhatsApp Link Generator](https://kitmint.app/whatsapp-link-generator/) - Create wa.me click-to-chat links with a message and QR code.
 - [XML Sitemap Generator](https://kitmint.app/sitemap-generator/) - Turn a list of URLs into a sitemap.xml file.
 
-[All seo & website tools on KitMint](https://kitmint.app/seo-tools/)
+[All SEO & Website Tools on KitMint](https://kitmint.app/seo-tools/)
 
 **[⬆ back to top](#contents)**
 
@@ -397,7 +395,7 @@ Convert subtitle files between SRT, VTT and plain text, right in your browser.
 - [Text to SRT Converter](https://kitmint.app/text-to-srt/) - Turn a plain script into timed SRT subtitles in seconds.
 - [VTT to SRT Converter](https://kitmint.app/vtt-to-srt/) - Convert WebVTT .vtt captions into .srt for editors and media players.
 
-[All subtitle converters on KitMint](https://kitmint.app/subtitle-converters/)
+[All Subtitle Converters on KitMint](https://kitmint.app/subtitle-converters/)
 
 **[⬆ back to top](#contents)**
 
@@ -417,7 +415,7 @@ Fix out-of-sync subtitles, change frame rates and clean up caption files.
 - [Subtitle Reading Speed Checker](https://kitmint.app/subtitle-reading-speed-checker/) - Find subtitles that are too fast, too long or on screen too briefly.
 - [Subtitle Word Counter](https://kitmint.app/subtitle-word-counter/) - Count words, runtime, speech pace and most-used words in a subtitle file.
 
-[All subtitle sync & editing on KitMint](https://kitmint.app/subtitle-editing/)
+[All Subtitle Sync & Editing on KitMint](https://kitmint.app/subtitle-editing/)
 
 **[⬆ back to top](#contents)**
 
@@ -439,7 +437,7 @@ Work out file size, bitrate and aspect ratio before you export or upload.
 - [Video Speed Calculator](https://kitmint.app/video-speed-calculator/) - How long a video takes at 1.25×, 1.5×, 2× or any playback speed.
 - [YouTube Money Calculator](https://kitmint.app/youtube-money-calculator/) - Estimate YouTube earnings from views, topic and audience country.
 
-[All video calculators on KitMint](https://kitmint.app/video-calculators/)
+[All Video Calculators on KitMint](https://kitmint.app/video-calculators/)
 
 **[⬆ back to top](#contents)**
 
@@ -451,7 +449,7 @@ Prayer times for any city, Qibla direction, Hijri dates and a zakat calculator. 
 - [Prayer Times](https://kitmint.app/prayer-times/) - Accurate salah times for any city, with Qibla.
 - [Zakat Calculator](https://kitmint.app/zakat-calculator/) - Work out the zakat due on your wealth.
 
-[All islamic tools on KitMint](https://kitmint.app/islamic-tools/)
+[All Islamic Tools on KitMint](https://kitmint.app/islamic-tools/)
 
 **[⬆ back to top](#contents)**
 
